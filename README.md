@@ -56,6 +56,7 @@ A curated directory of AI tools that are **genuinely free to use** — not free 
 | Tool | Best for | Free-tier limit | Link |
 | ---- | -------- | --------------- | ---- |
 | Otter.ai | Meeting transcription & notes | 300 minutes/month; max 30 minutes per conversation | [otter.ai](https://otter.ai) |
+| [ReMynd](https://remyndai.com/) | Local photographic memory for your Mac, with local audio transcription | Free plan available | [remyndai.com](https://remyndai.com/) |
 | ElevenLabs | AI voice generation & text-to-speech | Free tier available | [elevenlabs.io](https://elevenlabs.io) |
 | Whisper (OpenAI) | Speech-to-text, runs locally | Free & open source | [github.com/openai/whisper](https://github.com/openai/whisper) |
 
