@@ -84,6 +84,7 @@ A curated directory of AI tools that are **genuinely free to use** — not free 
 | Perplexity | AI search with cited answers | Free tier available | [perplexity.ai](https://www.perplexity.ai) |
 | Consensus | AI search over research papers | Free tier available | [consensus.app](https://consensus.app) |
 | Semantic Scholar | Free academic paper search | Free | [semanticscholar.org](https://www.semanticscholar.org) |
+| Shuka Planet | Comparing AI subscription prices (ChatGPT Plus/Claude/Gemini) with warranty terms | Free, no sign-up or card | [shukaplanet.com](https://shukaplanet.com/products/chatgpt-plus/) |
 
 ## Honest Notes
 
